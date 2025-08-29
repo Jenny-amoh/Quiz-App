@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=timer" />
+
+    <link rel="stylesheet" href="style.css">
+    <title>Quiz app</title>
+</head>
+<body>
+    <div class="container">
+        
+        <div class="firstContainer">
+            <h2>Quiz Configuration</h2>
+            <h3>Select Categories</h3>
+
+            <div class="categories">
+                <div class="box">
+                    <p class="Icon a">A</p>
+                    <p class="text">Programming</p>
+                </div>
+                <div class="box">
+                    <p class="Icon b">B</p>
+                    <p class="text">Geography</p>
+                </div>
+                <div class="box">
+                <p class="Icon c">C</p>
+                <p class="text">Mathematics</p>
+            </div>
+            <div class="box">
+                <p class="Icon d">D</p>
+                <p class="text">Entertainment</p>
+            </div>
+            </div>
+            <div class="numOfQuestions">
+                <h3>No. of Questions</h3>
+                <span class="numQtns">
+                    <button>5</button>
+                    <button>10</button>
+                    <button>15</button>
+                    <button>20</button>
+                    <button>30</button>
+                </span>
+            </div>
+            <div class="start"><button class="startQuiz">Start Quiz</button></div>
+        </div>
+
+        <div class="secondContainer">
+            <div class="header">
+                <h2>Quiz Application</h2>
+                <div class="QuizTimer">
+                    <div class="icon"><svg xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px" 
+                        fill="#e23535"><path d="M360-840v-80h240v80H360Zm80 440h80v-240h-80v240Zm40 320q-74 0-139.5-28.5T226-186q-49-49-77.5-114.5T120-440q0-74 28.5-139.5T226-694q49-49 114.5-77.5T480-800q62 0 119 20t107 58l56-56 56 56-56 56q38 50 58 107t20 119q0 74-28.5 139.5T734-186q-49 49-114.5 77.5T480-80Zm0-80q116 0 198-82t82-198q0-116-82-198t-198-82q-116 0-198 82t-82 198q0 116 82 198t198 82Zm0-280Z"/></svg>
+                    </div>
+                    <h4 id="countdown">0s</h4>
+                </div>
+            </div>
+
+            <h3 class="question">In Javascript, how do you create a function</h3>
+            <div class="optionList">
+                <!-- <button class="options" readonly>create function myFunction()</button> 
+                <button class="options" readonly>def function myFunction()</button>
+                <button class="options" readonly>func myFunction()</button>
+                <button class="options" readonly>function myFunction()</button>  -->
+            </div>
+            <div class="footer">
+                <div><strong>2</strong> of <strong>10</strong> Questions</div>
+                <div class="quizNavigation">
+                    <p class="button">Next</p>
+                    <p><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" 
+                        fill="#FFFFFF"><path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z"/></svg>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+       
+   <script src="script.js"></script>
+</body>
+</html>
